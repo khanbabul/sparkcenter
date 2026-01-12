@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spark English Learning Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="particles"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Spark Logo">
+            <span>SPARK</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact" class="btn-nav">Contact</a></li>
+            <li><button class="btn-video-nav" onclick="openVideo()">Watch Video</button></li>
+        </ul>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+    </nav>
+
+    <section id="home" class="hero" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('cover.jpg'); background-size: cover; background-position: center;">
+        <div class="hero-content fade-in">
+            <h1>SPARK ENGLISH <span class="gradient-text">LEARNING CENTER</span></h1>
+            <p>Ignite Your Future Through Language Excellence</p>
+            <p class="tagline">Improve Your English Speaking, Reading, and Writing.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Join Now</a>
+                <a href="#courses" class="btn btn-secondary">Explore Courses</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Who I am</h2>
+            <p class="center-text">Mr. Jawahar Umedani is a highly experienced educationist and English language teacher with over 25 years of service in the field of education, having begun his teaching career in 2000. He is currently working as an Assistant Education Officer BPS -17 in the Education Literacy Department ,Tharparkar. Previously, he served as a Head Teacher and Headmaster for more than eight years, contributing significantly to academic leadership and school development. He is also the founder of SPARK English Learning Center Mithi, where he has been teaching English language skills to a diverse range of students. Over the years, he has educated and mentored thousands of learners, helping them gain confidence and proficiency in English.</p>
+        </div>
+    </section>
+
+    <section class="features section-padding">
+        <div class="container">
+            <h2 class="section-title">Why Choose <span class="gradient-text">Spark?</span></h2>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <h3>Experienced Teachers</h3>
+                    <p>Learn from the best mentors in Mithi.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <h3>Affordable Fees</h3>
+                    <p>Quality education that fits your budget.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <h3>Friendly Environment</h3>
+                    <p>A space where you feel comfortable to speak.</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <h3>Practical Learning</h3>
+                    <p>Focus on real-world conversation skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses section-padding">
+        <div class="container">
+            <h2 class="section-title">Our Courses</h2>
+            <div class="course-list">
+                <div class="course-item">
+                    <h4>Basic English</h4>
+                    <p style="margin-bottom: 15px; font-size: 0.9rem;">Foundation of Language</p>
+                    <button class="btn-course" id="btnGrammar">Grammar Syllabus</button>
+                </div>
+                <div class="course-item">
+                    <h4>Vocabulary & Pronunciation</h4>
+                    <p style="margin-bottom: 15px; font-size: 0.9rem;">Fluency Building</p>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button class="btn-course-small" id="btnVocab">Vocabulary</button>
+                        <button class="btn-course-small" id="btnPronun">Pronunciation</button>
+                    </div>
+                </div>
+                <div class="course-item">
+                    <h4>Writing Skills</h4>
+                    <p style="margin-bottom: 15px; font-size: 0.9rem;">Professional & Academic</p>
+                    <button class="btn-course" id="btnWriting">Writing Topics</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Student <span class="gradient-text">Activities</span></h2>
+            <p class="center-text" style="margin-bottom: 40px;">Practical learning through Talk Shows, Debates, and Live Presentations.</p>
+            
+            <div class="course-list">
+                <div class="course-item">
+                    <h4>Talk Shows</h4>
+                    <p style="margin-bottom: 15px;">Live sessions to build confidence.</p>
+                    <button class="btn-course" id="btnTalk">View Highlights</button>
+                </div>
+                <div class="course-item">
+                    <h4>Debate Competitions</h4>
+                    <p style="margin-bottom: 15px;">Argue logically and express opinions.</p>
+                    <button class="btn-course" id="btnDebate">See Competition</button>
+                </div>
+                <div class="course-item">
+                    <h4>Stage Presentations</h4>
+                    <p style="margin-bottom: 15px;">Master public speaking skills.</p>
+                    <button class="btn-course" id="btnStage">View Presentation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title">Start Your Journey Today</h2>
+            <div class="contact-box">
+                <p><strong>Call Us:</strong> +92 333 2513165</p>
+                <p><strong>WhatsApp:</strong> +92 333 2513165</p>
+                <p><strong>Location:</strong> Mithi, Tharparkar</p>
+                <a href="#" class="btn btn-primary open-modal-btn">Get Admission</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Spark English Learning Center. All Rights Reserved.</p>
+            <div class="socials">
+                <a href="https://chat.whatsapp.com/IKLrPETdYHH1mcCbZ59Yab" target="_blank">WhatsApp</a> | <a href="https://web.facebook.com/jawar.lal.3" target="_blank">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content fade-in" style="text-align: center; padding: 40px;">
+            <div class="success-icon">✔</div>
+            <h2 class="section-title" style="margin-bottom: 10px;">Awesome!</h2>
+            <p style="color: #ccc; margin-bottom: 30px;">Application Submitted Successfully.<br>We will contact you soon.</p>
+            <button id="closeSuccessBtn" class="btn btn-primary">Okay, Great!</button>
+        </div>
+    </div>
+
+    <div id="admissionModal" class="modal">
+        <div class="modal-content fade-in">
+            <span class="close-btn" id="closeAdmission">&times;</span>
+            <h2 class="section-title">Admission <span class="gradient-text">Form</span></h2>
+            <form id="admissionForm">
+                <div class="input-group">
+                    <label>Student Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label>Father's Name</label>
+                    <input type="text" placeholder="Enter father's name" required>
+                </div>
+                <div class="input-group">
+                    <label>Contact No.</label>
+                    <input type="tel" placeholder="03XX-XXXXXXX" required>
+                </div>
+                <div class="input-group">
+                    <label>Class / Course</label>
+                    <select required>
+                        <option value="" disabled selected>Select a Course</option>
+                        <option value="Basic">Basic English</option>
+                        <option value="Spoken">Spoken English</option>
+                        <option value="Writing">Writing Skills</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Address</label>
+                    <textarea rows="3" placeholder="Enter your address" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="grammarModal" class="modal"><div class="modal-content fade-in"><span class="close-btn close-course-modal">&times;</span><h3 style="color: var(--primary);">Grammar Syllabus</h3><ul class="modal-list"><li>Parts of Speech</li><li>12 Tenses</li><li>Active & Passive Voice</li><li>Direct & Indirect</li><li>Modal Verbs</li></ul></div></div>
+    
+    <div id="vocabModal" class="modal"><div class="modal-content fade-in"><span class="close-btn close-course-modal">&times;</span><h3 style="color: var(--primary);">Word Power</h3><div class="vocab-grid"><div class="vocab-col"><h4>Simple</h4><p>happy</p><p>awsome</p><p>lazy</p><p>claver</p><p>bad</p></div><div class="vocab-col"><h4>Medium</h4><p>tiny</p><p>bitter</p><p>might</p><p>sink</p><p>horrible</p></div><div class="vocab-col"><h4>Difficult</h4><p>commandable</p><p>notorous</p><p>linger</p><p>alarming</p><p>Atrocious</p></div></div></div></div>
+    
+    <div id="pronunModal" class="modal"><div class="modal-content fade-in"><span class="close-btn close-course-modal">&times;</span><h3 style="color: var(--primary);">Pronunciation</h3><ul class="modal-list"><li>Phonetic Sounds</li><li>Silent Letters</li><li>Intonation</li><li>Accents</li></ul></div></div>
+    
+    <div id="writingModal" class="modal"><div class="modal-content fade-in"><span class="close-btn close-course-modal">&times;</span><h3 style="color: var(--primary);">Writing Syllabus</h3><ul class="modal-list"><li>Essay Writing</li><li>Letters & Applications</li><li>CV Building</li><li>Creative Writing</li></ul></div></div>
+
+    <div id="talkModal" class="modal">
+        <div class="modal-content fade-in" style="width: auto; max-width: 800px; text-align: center;">
+            <span class="close-btn close-course-modal">&times;</span>
+            <h3 style="color: var(--primary); margin-bottom: 15px;">Talk Shows Highlights</h3>
+            <img src="Talk shows.jpeg" alt="Talk Shows" class="modal-img">
+        </div>
+    </div>
+
+    <div id="debateModal" class="modal">
+        <div class="modal-content fade-in" style="width: auto; max-width: 800px; text-align: center;">
+            <span class="close-btn close-course-modal">&times;</span>
+            <h3 style="color: var(--primary); margin-bottom: 15px;">Debate Competition</h3>
+            <img src="debate.jpeg" alt="Debate" class="modal-img">
+        </div>
+    </div>
+
+    <div id="stageModal" class="modal">
+        <div class="modal-content fade-in" style="width: auto; max-width: 800px; text-align: center;">
+            <span class="close-btn close-course-modal">&times;</span>
+            <h3 style="color: var(--primary); margin-bottom: 15px;">Stage Presentations</h3>
+            <img src="stage.jpeg" alt="Stage" class="modal-img">
+        </div>
+    </div>
+    <div id="videoModal" class="video-overlay">
+    <span class="close-video-btn" onclick="closeVideo()">&times;</span>
+    <video id="myVideo" controls class="popup-video-player">
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
